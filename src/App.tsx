@@ -21,9 +21,12 @@ export default function App() {
   return (
     <div className="device">
       <header className="device-header">
-        <div>
-          <h1 className="logo">CRAVESAFAR</h1>
-          <p className="tagline">EXPLORE. STAMP. GET REWARDED.</p>
+        <div className="brand">
+          <img className="brand-logo" src="/icons/icon.svg" alt="" width="58" height="58" />
+          <div>
+            <h1 className="logo">CRAVE<span>SAFAR</span></h1>
+            <p className="tagline">EXPLORE. STAMP. GET REWARDED.</p>
+          </div>
         </div>
         <span className={`mode-badge${store.demo ? ' demo' : ' live'}`}>
           {store.demo ? 'DEMO MODE' : 'LIVE'}

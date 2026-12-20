@@ -55,7 +55,14 @@ h1, h2, h3, .pixel-btn, .nav-btn, .side-tab, .logo, .screen-title, .list-title {
   padding: 16px 16px 8px;
   color: var(--ink);
 }
-.logo { margin: 0; font-size: 26px; letter-spacing: 1px; text-shadow: 3px 3px 0 rgba(255,255,255,.65); }
+.brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.brand-logo {
+  width: 58px; height: 58px; flex: 0 0 auto;
+  border: 3px solid var(--ink); border-radius: 14px;
+  box-shadow: 3px 3px 0 var(--ink); background: #071633;
+}
+.logo { margin: 0; font-size: 23px; letter-spacing: 1px; text-shadow: 3px 3px 0 rgba(255,255,255,.65); }
+.logo span { color: var(--orange); }
 .tagline { margin: 6px 0 0; font-size: 17px; font-weight: bold; letter-spacing: 1px; }
 
 .mode-badge {
